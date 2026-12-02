@@ -487,3 +487,10 @@ body.home .now { margin-top: 40px; }
   .review.post .btn.tick { width: 34px; min-width: 34px; font-size: 1rem; }
 }
 .when-date .posted { display:inline-block; font-weight:600; font-size:.85em; letter-spacing:.04em; color:#fff; background:var(--forest); padding:2px 8px; border-radius:99px; margin-left:2px; }
+/* November archive (2 Dec): folded at the bottom of each feed */
+details.archive { grid-column: 1 / -1; width: 100%; margin: 40px 0 0; border-top: 1px solid var(--rule); padding-top: 18px; }
+details.archive > summary { cursor: pointer; list-style: none; font: 400 1.15rem var(--serif, Fraunces, serif); color: var(--sage); padding: 10px 0 18px; }
+details.archive > summary::-webkit-details-marker { display: none; }
+details.archive > summary::after { content: ' +'; }
+details.archive[open] > summary::after { content: ' \2212'; }
+details.archive[open] { display: block; }
