@@ -53,25 +53,14 @@ const TYPES = [
 const t1 = li => ({
   1: `<body style="background:#1e1a16;color:${C.ivory}">${photo('sunchair', '62% 50%', 'linear-gradient(180deg,rgba(24,20,16,.86) 0%,rgba(24,20,16,.5) 40%,rgba(24,20,16,.66) 100%)')}${series(li, C.gold)}
     <p class="serif" style="position:absolute;left:90px;right:90px;top:150px;font-size:100px;font-weight:400;line-height:1;color:${C.ivory}">The Within <i style="color:${C.gold}">Compass</i></p>
-    <p style="position:absolute;left:90px;right:120px;top:290px;font:400 30px/1.45 Jost;color:rgba(250,248,245,.92)">A clear, simple picture of your life today. Fifteen minutes, one page, and a whole year at a glance.</p>
+    <p style="position:absolute;left:90px;right:120px;top:290px;font:400 30px/1.45 Jost;color:rgba(250,248,245,.92)">An honest picture of your life today, so you can choose where to go next.</p>
     <div style="position:absolute;left:170px;top:470px">${wheel([8, 6, 4, 7, 5, 6, 8, 3], 740, { ring: 'rgba(250,248,245,.3)', fill: 'rgba(227,196,156,.28)', line: C.gold, labels: AREAS, labelCol: 'rgba(250,248,245,.95)', fs: 30 })}</div>
     ${W(true, li)}</body>`,
   2: `<body class="paper">
-    <p class="serif" style="position:absolute;left:90px;right:90px;top:100px;font-size:70px;font-weight:400;line-height:1.05;color:${C.forest}">How it <i style="color:${C.mocha}">works</i></p>
-    ${[['Choose eight areas of your life.', `<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:20px">${AREAS.map(a => `<span style="background:${C.ivory};border:1.5px solid rgba(47,58,50,.18);border-radius:99px;padding:8px 20px;font:400 24px Jost">${a}</span>`).join('')}</div><p style="font:400 25px/1.4 Jost;margin-top:14px;opacity:.75">Or your own words: spirituality, home, community.</p>`],
-       ['Score each one from 1 to 10.', `<p style="font:400 28px/1.45 Jost;margin-top:12px">For how satisfied you feel right now, not how satisfied you think you should feel. 1 sits at the centre, 10 at the outer ring.</p>`],
-       ['Join the dots, then look at the shape.', `<p style="font:400 28px/1.45 Jost;margin-top:12px">The shape tells you more than any single number. Where is it full, and where does it dip?</p>`]]
-      .map(([h, body], i) => `<div style="position:absolute;left:90px;right:90px;top:${250 + i * 330}px;display:flex;gap:36px">
-        <p class="serif" style="font-size:80px;font-weight:400;line-height:.9;color:${C.mocha};width:110px;flex:none">0${i + 1}</p>
-        <div style="border-top:1.5px solid rgba(47,58,50,.2);padding-top:22px;flex:1"><p class="serif" style="font-size:44px;font-weight:500;line-height:1.1;color:${C.forest}">${h}</p>${body}</div></div>`).join('')}
-    ${W(false, li)}</body>`,
-  3: `<body class="paper">
-    <p class="serif" style="position:absolute;left:90px;right:90px;top:90px;font-size:64px;font-weight:400;line-height:1.05;color:${C.forest}">What your shape <i style="color:${C.mocha}">says</i></p>
-    <div style="position:absolute;left:90px;right:90px;top:220px;display:grid;grid-template-columns:1fr 1fr;gap:26px">
-      ${TYPES.map(([h, sc, t], i) => `<div style="background:${C.ivory};border-radius:18px;padding:30px 28px;box-shadow:0 8px 20px rgba(60,50,40,.07)">
-        <div style="display:flex;align-items:center;gap:18px">${wheel(sc, 124, { ring: 'rgba(47,58,50,.16)', fill: i === 1 ? 'rgba(176,141,111,.3)' : 'rgba(147,168,148,.3)', line: i === 1 ? C.mocha : C.sage })}
-        <p class="serif" style="font-size:35px;font-weight:500;line-height:1.05;color:${C.forest}">${h}</p></div>
-        <p style="font:400 28px/1.42 Jost;margin-top:16px">${t}</p></div>`).join('')}</div>
+    <p class="serif" style="position:absolute;left:90px;right:90px;top:100px;font-size:76px;font-weight:400;line-height:1.05;color:${C.forest}">Where are you <i style="color:${C.mocha}">now?</i></p>
+    <p style="position:absolute;left:90px;right:90px;top:250px;font:400 33px/1.5 Jost">Before choosing a direction, it helps to know where you stand. The Within Compass looks at your whole life together: work, health, relationships, growth and joy.</p>
+    <p style="position:absolute;left:90px;right:90px;top:470px;font:400 31px/1.5 Jost;opacity:.85">There is no right answer. What you notice is where the conversation begins.</p>
+    ${['Where do I feel full?', 'Where am I running low?', 'What is quietly asking for my attention?'].map((q, i) => `<p class="serif" style="position:absolute;left:90px;right:90px;top:${640 + i * 110}px;font-size:46px;font-style:italic;font-weight:400;line-height:1.2;color:${C.forest};border-left:4px solid ${C.mocha};padding-left:30px">${q}</p>`).join('')}
     ${cta(li, false)}${W(false, li)}</body>`,
 });
 
@@ -81,24 +70,22 @@ const CIRCLED = new Set(['Freedom', 'Family', 'Growth']);
 const t2 = li => ({
   1: `<body style="background:${C.forest};color:${C.ivory}">${photo('blindsplant', '50% 40%', 'linear-gradient(180deg,rgba(30,36,32,.86) 0%,rgba(30,36,32,.45) 45%,rgba(30,36,32,.7) 100%)')}${series(li, C.gold)}
     <p class="serif" style="position:absolute;left:90px;right:90px;top:150px;font-size:100px;font-weight:400;line-height:1">Within <i style="color:${C.gold}">Core</i></p>
-    <p style="position:absolute;left:90px;right:140px;top:290px;font:400 31px/1.45 Jost;opacity:.92">A values session to find the few things that matter most to you. When work honours them, even hard weeks feel right. When it doesn’t, even a good job can feel wrong.</p>
+    <p style="position:absolute;left:90px;right:140px;top:290px;font:400 31px/1.45 Jost;opacity:.92">The few things that matter most to you. They stay with you for life, and they keep evolving in form.</p>
     <div style="position:absolute;left:90px;right:90px;top:600px;display:flex;flex-wrap:wrap;gap:44px 58px;align-items:center">
       ${WORDS.map((w, i) => `<span class="serif" style="position:relative;font-size:${[44, 38, 50, 36, 42][i % 5]}px;${CIRCLED.has(w) ? `color:${C.gold}` : 'color:rgba(250,248,245,.62)'}">${w}${CIRCLED.has(w) ? `<svg style="position:absolute;left:-18px;top:-12px;width:calc(100% + 36px);height:calc(100% + 24px)" viewBox="0 0 100 40" preserveAspectRatio="none"><ellipse cx="50" cy="20" rx="48" ry="18" fill="none" stroke="${C.gold}" stroke-width="1.6" transform="rotate(-3 50 20)"/></svg>` : ''}</span>`).join('')}</div>
     ${W(true, li)}</body>`,
   2: `<body class="paper">
-    <p class="serif" style="position:absolute;left:90px;right:90px;top:100px;font-size:70px;font-weight:400;line-height:1.05;color:${C.forest}">Find yours in <i style="color:${C.mocha}">20 minutes</i></p>
-    ${[['Circle 10 to 12 words.', 'Read a list of values slowly. Circle every word that makes you feel something, not the ones you think you should choose.', 12],
-       ['Narrow them to five.', 'If you could only keep five, which would stay?', 5],
-       ['Keep three, in your own words.', 'Write what each one means to you, and a moment you lived it. “Freedom” for one person is “Family” for another.', 3]]
-      .map(([h, t, n], i) => `<div style="position:absolute;left:90px;right:90px;top:${250 + i * 320}px;display:flex;gap:36px;align-items:flex-start">
-        <div style="width:150px;flex:none;display:flex;flex-wrap:wrap;gap:8px;padding-top:8px">${Array.from({ length: n }, () => `<span style="width:${n > 5 ? 26 : n > 3 ? 40 : 56}px;height:${n > 5 ? 26 : n > 3 ? 40 : 56}px;border-radius:50%;background:${i === 2 ? C.mocha : C.lsage}"></span>`).join('')}</div>
-        <div style="border-top:1.5px solid rgba(47,58,50,.2);padding-top:22px;flex:1"><p class="serif" style="font-size:44px;font-weight:500;line-height:1.1;color:${C.forest}">${h}</p><p style="font:400 28px/1.45 Jost;margin-top:12px">${t}</p></div></div>`).join('')}
+    <p class="serif" style="position:absolute;left:90px;right:90px;top:100px;font-size:72px;font-weight:400;line-height:1.08;color:${C.forest}">Values don’t change. <i style="color:${C.mocha}">They evolve.</i></p>
+    <p style="position:absolute;left:90px;right:90px;top:300px;font:400 33px/1.5 Jost">The value stays the same. The form it takes keeps growing with you.</p>
+    ${[['Early in your career', 'Freedom means seeing the world.'], ['Years later', 'Freedom means time with family.'], ['Further on', 'Freedom means choosing your own work.']].map(([h, t], i) => `<div style="position:absolute;left:90px;right:90px;top:${450 + i * 200}px;display:flex;gap:34px;align-items:center">
+      <span style="width:${44 + i * 22}px;height:${44 + i * 22}px;border-radius:50%;background:${i === 2 ? C.mocha : C.lsage};flex:none;margin-left:${(66 - i * 22) / 2}px;margin-right:${(66 - i * 22) / 2}px"></span>
+      <div style="border-top:1.5px solid rgba(47,58,50,.2);padding-top:18px;flex:1"><p class="lab" style="color:${C.mocha}">${h}</p><p class="serif" style="font-size:44px;font-weight:400;line-height:1.15;margin-top:8px;color:${C.forest}">${t}</p></div></div>`).join('')}
     ${W(false, li)}</body>`,
   3: `<body class="paper">
-    <p class="serif" style="position:absolute;left:90px;right:90px;top:100px;font-size:66px;font-weight:400;line-height:1.08;color:${C.forest}">Then use them as <i style="color:${C.mocha}">a filter</i></p>
-    <p style="position:absolute;left:90px;right:90px;top:300px;font:400 33px/1.5 Jost">Before a big decision, a new role, a move, a restart, or a yes you’re unsure about, ask one question:</p>
-    <p class="serif" style="position:absolute;left:90px;right:90px;top:500px;font-size:56px;font-style:italic;font-weight:400;line-height:1.2;color:${C.forest};border-left:4px solid ${C.mocha};padding-left:34px">Does this honour my top three?</p>
-    <p style="position:absolute;left:90px;right:90px;top:700px;font:400 31px/1.5 Jost;opacity:.85">If freedom is one of yours, a role with no say over your time will cost you, however good the title or the pay.</p>
+    <p class="serif" style="position:absolute;left:90px;right:90px;top:100px;font-size:68px;font-weight:400;line-height:1.08;color:${C.forest}">Drift, or <i style="color:${C.mocha}">alignment?</i></p>
+    <div style="position:absolute;left:90px;right:90px;top:300px;display:grid;grid-template-columns:1fr 1fr;gap:26px">
+      ${[['Drifting', 'Discomfort, friction, a good job that somehow feels wrong.', C.mocha], ['In line', 'Ease and flow. Hard weeks that still feel right.', C.sage]].map(([h, t, col]) => `<div style="background:${C.ivory};border-radius:18px;padding:44px 36px 50px;box-shadow:0 8px 20px rgba(60,50,40,.07);border-top:6px solid ${col}"><p class="serif" style="font-size:48px;font-weight:500;color:${C.forest}">${h}</p><p style="font:400 32px/1.45 Jost;margin-top:16px">${t}</p></div>`).join('')}</div>
+    <p class="serif" style="position:absolute;left:90px;right:90px;top:800px;font-size:46px;font-style:italic;font-weight:400;line-height:1.2;color:${C.forest};border-left:4px solid ${C.mocha};padding-left:34px">How are you experiencing this right now?</p>
     ${cta(li, false)}${W(false, li)}</body>`,
 });
 

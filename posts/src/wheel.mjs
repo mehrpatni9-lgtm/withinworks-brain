@@ -47,22 +47,20 @@ const pages = name => ({
     <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(47,58,50,.97) 0%,rgba(47,58,50,.9) 45%,rgba(47,58,50,.55) 80%,rgba(47,58,50,.45) 100%)"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(47,58,50,.85) 0%,rgba(47,58,50,0) 32%,rgba(47,58,50,0) 70%,rgba(47,58,50,.8) 100%)"></div>
     <p style="position:absolute;left:90px;top:100px;font:500 20px Jost;letter-spacing:.28em;text-transform:uppercase;color:${C.gold}">Year-end check-in</p>
-    <p class="serif" style="position:absolute;left:90px;right:90px;top:150px;font-size:88px;font-weight:400;line-height:1.04">2026 is almost over.</p>
-    <p class="serif" style="position:absolute;left:90px;right:300px;top:262px;font-size:54px;font-weight:400;line-height:1.15;color:${C.gold}"><i>What does your wheel say about it?</i></p>
+    <p class="serif" style="position:absolute;left:90px;right:90px;top:150px;font-size:88px;font-weight:400;line-height:1.04">2027 starts from here.</p>
+    <p class="serif" style="position:absolute;left:90px;right:300px;top:262px;font-size:54px;font-weight:400;line-height:1.15;color:${C.gold}"><i>Where are you now, and where are you headed?</i></p>
 
-    <p style="position:absolute;left:90px;right:420px;top:1035px;font:400 27px/1.45 Jost;color:rgba(250,248,245,.9)">The Wheel of Life is a simple coaching tool. Score eight areas of your life from 1 to 10, and the shape shows where your year really went.</p>
+    <p style="position:absolute;left:90px;right:420px;top:1035px;font:400 27px/1.45 Jost;color:rgba(250,248,245,.9)">The Within Compass gives you an honest starting point: your whole life, on one page.</p>
     <div style="position:absolute;left:30px;top:410px">${wheel([8, 6, 4, 7, 5, 6, 8, 3], 610, { ring: 'rgba(250,248,245,.28)', fill: 'rgba(227,196,156,.3)', line: C.gold, labels: ['Career', 'Money', 'Health', 'Family', 'Love', 'Friends', 'Growth', 'Fun'], labelCol: 'rgba(250,248,245,.92)' })}</div>
     ${W(true, name)}</body>`,
   2: `<body class="paper">
-    <p class="serif" style="position:absolute;left:90px;right:90px;top:100px;font-size:70px;font-weight:400;line-height:1.08;color:${C.forest}">Which wheel is <i style="color:${C.mocha}">yours?</i></p>
-    <div style="position:absolute;left:90px;right:90px;top:250px;display:grid;grid-template-columns:1fr 1fr;gap:26px">
-      ${TYPES.map(([h, t, sc], i) => `<div style="background:${C.ivory};border-radius:20px;padding:26px 20px 24px;text-align:center;box-shadow:0 10px 24px rgba(60,50,40,.08)">
-        ${wheel(sc, 210, { ring: 'rgba(47,58,50,.16)', fill: i === 1 ? 'rgba(176,141,111,.3)' : 'rgba(147,168,148,.3)', line: i === 1 ? C.mocha : C.sage })}
-        <p class="serif" style="font-size:40px;font-weight:500;color:${C.forest};margin-top:14px">${h}</p>
-</div>`).join('')}</div>
-    <div style="position:absolute;left:90px;right:90px;top:1000px;text-align:center">
-      <span style="display:inline-block;background:${C.forest};color:${C.ivory};font:500 34px Jost;letter-spacing:.04em;padding:22px 40px;border-radius:14px;box-shadow:10px 10px 0 ${C.gold}">Comment <b style="color:${C.gold};letter-spacing:.12em">WHEEL</b> for the free worksheet</span>
-      <p style="font:400 25px/1.4 Jost;margin-top:26px;color:${C.charcoal}">Score your eight areas, find your type and read what it means for 2027.<br>Sent straight to your DMs.</p></div>
+    <p class="serif" style="position:absolute;left:90px;right:90px;top:100px;font-size:70px;font-weight:400;line-height:1.08;color:${C.forest}">Three questions for <i style="color:${C.mocha}">2027</i></p>
+    ${['Where am I starting from?', 'Where am I headed?', 'What would help me get there sooner?'].map((q, i) => `<div style="position:absolute;left:90px;right:90px;top:${270 + i * 200}px;display:flex;gap:36px;align-items:baseline">
+      <p class="serif" style="font-size:80px;font-weight:400;line-height:.9;color:${C.mocha};width:110px;flex:none">0${i + 1}</p>
+      <p class="serif" style="flex:1;border-top:1.5px solid rgba(47,58,50,.2);padding-top:22px;font-size:50px;font-weight:400;line-height:1.15;color:${C.forest}">${q}</p></div>`).join('')}
+    <div style="position:absolute;left:90px;right:90px;top:960px;text-align:center">
+      <span style="display:inline-block;background:${C.forest};color:${C.ivory};font:500 34px Jost;letter-spacing:.04em;padding:22px 40px;border-radius:14px;box-shadow:10px 10px 0 ${C.gold}">Comment <b style="color:${C.gold};letter-spacing:.12em">COMPASS</b> for the free worksheet</span>
+      <p style="font:400 25px/1.4 Jost;margin-top:26px;color:${C.charcoal}">Your starting point for 2027, on one page.<br>Sent straight to your DMs.</p></div>
     ${W(false, name)}</body>`,
 });
 
