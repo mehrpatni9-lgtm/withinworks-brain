@@ -50,7 +50,7 @@ const pages = name => ({
     <img src="${COVER}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 50%">
     <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(243,238,230,.0) 45%,rgba(30,28,24,.35) 100%)"></div>
     <div style="position:absolute;left:56px;top:80px;width:620px;background:${C.ivory};border-radius:50%/46%;padding:96px 92px;box-shadow:0 18px 40px rgba(40,30,20,.22);text-align:center">
-      <p class="serif" style="font-size:62px;font-weight:400;line-height:1.12;color:${C.forest}">${name ? `What happens in a coaching <i style="color:${C.mocha}">session?</i>` : `What’s my session <i style="color:${C.mocha}">all about?</i>`}</p></div>
+      <p class="serif" style="font-size:62px;font-weight:400;line-height:1.12;color:${C.forest}">${name ? `What happens in a coaching <i style="color:${C.mocha}">session?</i>` : `What’s my coaching session <i style="color:${C.mocha}">all about?</i>`}</p></div>
     <span style="position:absolute;left:400px;top:500px;width:46px;height:46px;border-radius:50%;background:${C.ivory};box-shadow:0 10px 24px rgba(40,30,20,.2)"></span>
     <span style="position:absolute;left:448px;top:556px;width:26px;height:26px;border-radius:50%;background:${C.ivory};box-shadow:0 8px 18px rgba(40,30,20,.2)"></span>
     <p class="hand" style="position:absolute;right:80px;bottom:150px;font-size:54px;color:${C.ivory};transform:rotate(-3deg);text-shadow:0 2px 12px rgba(0,0,0,.35)">${name ? 'one session with Megha, start to finish' : 'let me walk you through one'}</p>
