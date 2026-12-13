@@ -136,7 +136,7 @@ L7 | How it arrives (Dabbawala)
 L8 | Capital, classrooms and conviction (Ladies Who Lead)
   Text: A room worth being in. Coach @Megha Bhalla at the @Ladies Who Lead Leaders Lounge.
 
-L9 | What’s my session all about?
+L9 | What’s my coaching session all about?
   Text: People often ask @Megha Bhalla what actually happens in a coaching session. / Here is one, from start to finish.
 
 L10 | An introduction to stillness (Stilltone at Sohum)
