@@ -38,3 +38,4 @@ clayhands: https://www.pexels.com/photo/person-forming-clay-pot-357428/
 carkeys: https://www.pexels.com/photo/car-keys-on-white-surface-842528/
 orangechairs: https://www.pexels.com/photo/modern-conference-room-with-orange-chairs-36149083/
 blankbook: https://www.pexels.com/photo/book-with-blank-cover-and-cup-of-coffee-6373354/
+windowroom: https://unsplash.com/photos/7uSVIDnf2gs (Unsplash licence, sunlight through a window in an empty room), Johari window, 13 Dec 2026

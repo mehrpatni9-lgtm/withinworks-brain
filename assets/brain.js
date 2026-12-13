@@ -25,16 +25,20 @@ const BRAIN = (() => {
   // Entries sent from this browser, shown at once while the sheet catches up.
   function pending() { return ls.get('pending') || []; }
 
+  // Mehr, 13 Dec: comments, captions and approvals on the Brain are Megha's. Only Mehr's housekeeping
+  // (Accepted, Done) keeps her name, so Megha's notes never show as Mehr's even on a shared browser.
+  const MEGHAS = new Set(['Comment', 'Suggestion', 'Approved', 'Voice', 'Idea']);
+  const author = kind => MEGHAS.has(kind) ? 'Megha' : who();
   async function send(kind, item, text) {
     if (DEMO) { const p = pending(); p.push({ time: new Date().toISOString(), from: who(), kind, item, text: text || '', demo: 1 }); ls.set('pending', p.slice(-50)); return; }
     const body = new URLSearchParams();
     body.append(ENTRY.item, item);
     body.append(ENTRY.kind, kind);
     body.append(ENTRY.text, text || '');
-    body.append(ENTRY.from, who());
+    body.append(ENTRY.from, author(kind));
     await fetch(FORM, { method: 'POST', mode: 'no-cors', body });
     const p = pending();
-    p.push({ time: new Date().toISOString(), from: who(), kind, item, text: text || '' });
+    p.push({ time: new Date().toISOString(), from: author(kind), kind, item, text: text || '' });
     ls.set('pending', p.slice(-50));
   }
 
@@ -67,7 +71,7 @@ const BRAIN = (() => {
     try {
       const res = await fetch(FEED + '&t=' + Date.now());
       rows = parseCSV(await res.text()).slice(1).filter(r => r[0])
-        .map(([time, from, kind, item, text]) => ({ time, from, kind, item, text }));
+        .map(([time, from, kind, item, text]) => ({ time, from: MEGHAS.has(kind) ? 'Megha' : from, kind, item, text }));
     } catch (e) {}
     // Keep local entries the sheet has not picked up yet.
     const seen = new Set(rows.map(r => r.kind + r.item + r.text));

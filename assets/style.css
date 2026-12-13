@@ -273,7 +273,7 @@ footer { padding: 36px 0 60px; font-size: 0.9rem; color: var(--text-faint); }
 .ig-media { position: relative; }
 .ig-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .ig-track::-webkit-scrollbar { display: none; }
-.ig-track img { flex: 0 0 100%; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; scroll-snap-align: start; }
+.ig-track img, .ig-track video { flex: 0 0 100%; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; scroll-snap-align: start; }
 .ig-count { position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,.6); color: #fff; font-size: 12px; padding: 3px 8px; border-radius: 99px; }
 .ig-arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; border: 0; background: rgba(255,255,255,.85); cursor: pointer; font-size: 16px; color: #262626; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
 .ig-arrow.prev { left: 10px; } .ig-arrow.next { right: 10px; }
@@ -290,7 +290,7 @@ footer { padding: 36px 0 60px; font-size: 0.9rem; color: var(--text-faint); }
 .review { padding: 14px 4px 0; display: grid; gap: 10px; }
 .review .note { font-size: 0.9rem; color: var(--text-faint); }
 .feed > *, .post-wrap, .ig, .ig-media { min-width: 0; }
-.ig-track img { height: auto; min-width: 0; }
+.ig-track img, .ig-track video { height: auto; min-width: 0; }
 .thumbs img { border: 1px solid rgba(255,255,255,.25); }
 .feed-wide { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
 @media (min-width: 1000px) { .feed { max-width: none; grid-template-columns: repeat(3, 1fr); gap: 28px; align-items: start; } }
