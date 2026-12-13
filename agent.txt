@@ -116,8 +116,8 @@ INSTAGRAM
 24 | Off the clock: Mahjong
   Caption: Off the clock, with friends and a Mahjong table. / It is a game of patience and quick decisions. You plan your hand, and the next tile can change everything, so you learn to adjust as you go. It is one of my favourite ways to switch off. / What helps you switch off?
 
-25 | What I learnt this season (with gratitude)
-  Caption: As the year ends, thank you to everyone who invited me into their events and shared what they know. One learning from each is in the slides. / Wishing you all a happy new year. See you in 2027.
+25 | What I learnt in 2026 (with gratitude)
+  Caption: WithinWorks began in 2026, and so did a habit of saying yes to learning. Eight events, eight lessons. / Thank you to every host and speaker, and to my family and friends who supported me through the launch.
 
 26 | How I explain coaching
   Caption: Coaching can be hard to explain until you have tried it. These four comparisons come closest.
@@ -176,7 +176,7 @@ L14 | Your starting point for 2027
   Text: 2026 is almost over. Before you set goals for 2027, it helps to know your starting point. / Where are you now, in your work, your health, your relationships and your growth? Where are you headed next year? And what would help you get there sooner? / The Within Compass is one of the tools @Megha Bhalla uses with clients at WithinWorks Leadership to answer the first question honestly, so the plans for 2027 start from where you really are. / Comment COMPASS and we’ll send you the free worksheet. / If you’d like support on the journey, reach out to Megha at www.withinworksleadership.com
 
 L15 | What I learnt this season (with gratitude)
-  Text: A year of learning, with thanks to every host who welcomed our founder @Megha Bhalla.
+  Text: Our founder's 2026, in eight lessons.
 
 L16 | The Worry Tree
   Text: Most leaders carry worries they cannot act on, as if carrying them were a form of responsibility. / The Worry Tree, from Gillian Butler and Tony Hope’s Manage Your Mind, offers a simpler path. If you can do something useful now, decide the next step. If you cannot, park it and return to today. / A tool coach @Megha Bhalla has been revisiting this season. Which worry would you park today?
@@ -196,8 +196,8 @@ L20 | The Within Compass
 L21 | Within Core
   Text: Our values don’t change. They evolve, taking different forms as life moves on. / When we drift away from them, we feel it as discomfort, even when everything looks fine from the outside. When we come back into line, there is ease and flow again. / Within Core is the values work @Megha Bhalla does with clients at WithinWorks Leadership: finding the few things that matter most, and noticing how they show up in life today. / How are you experiencing this right now?
 
-L22 | Two questions for a hard season (Nick Santonastasso)
-  Text: Two questions for the start of a new year, from @Nick Santonastasso’s talk at @EO Dubai: / What’s the gift in this? Who am I going to become because I am going through this? / Nick’s message was about grit and resilience. Difficult situations will come; what matters is what we take away from them. These two questions help you find that takeaway while the season is still hard.
+L22 | What a hard time leaves you with (Nick Santonastasso)
+  Text: At @EO Dubai, @Nick Santonastasso spoke about grit and resilience. Born with Hanhart syndrome, a rare condition, Nick has built his life as an athlete and speaker. / His message: difficult situations will come, and what matters is what we take away from them. He offered two questions for while you are still in it: / What’s the gift in this? Who am I going to become because I am going through this? / Coach @Megha Bhalla uses questions like these to help leaders find the learning inside a hard moment.
 
 L23 | The window of tolerance
   Text: Why do capable leaders make poor decisions under pressure? / Dr Dan Siegel’s window of tolerance offers one answer. When we are pushed too far, we either race or shut down. Good decisions live in the workable middle. / The skill is not to stay in the window all the time. It is to notice when you have left it, and to know what brings you back.
