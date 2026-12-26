@@ -59,7 +59,7 @@ const pages = name => ({
       <p class="serif" style="font-size:80px;font-weight:400;line-height:.9;color:${C.mocha};width:110px;flex:none">0${i + 1}</p>
       <p class="serif" style="flex:1;border-top:1.5px solid rgba(47,58,50,.2);padding-top:22px;font-size:50px;font-weight:400;line-height:1.15;color:${C.forest}">${q}</p></div>`).join('')}
     <div style="position:absolute;left:90px;right:90px;top:960px;text-align:center">
-      <span style="display:inline-block;background:${C.forest};color:${C.ivory};font:500 34px Jost;letter-spacing:.04em;padding:22px 40px;border-radius:14px;box-shadow:10px 10px 0 ${C.gold}">Comment <b style="color:${C.gold};letter-spacing:.12em">COMPASS</b> for the free worksheet</span>
+      <span style="display:inline-block;background:${C.forest};color:${C.ivory};font:500 34px Jost;letter-spacing:.04em;padding:22px 40px;border-radius:14px;box-shadow:10px 10px 0 ${C.gold}">Comment <b style="color:${C.gold};letter-spacing:.12em">COMPASS</b> for your worksheet</span>
       <p style="font:400 25px/1.4 Jost;margin-top:26px;color:${C.charcoal}">Your starting point for 2027, on one page.<br>Sent straight to your DMs.</p></div>
     ${W(false, name)}</body>`,
 });
